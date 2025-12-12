@@ -1,0 +1,17 @@
+/* Import Design System */
+@import '../design-system/styles/globals.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: var(--border-color-default);
+  }
+  body {
+    background-color: var(--neutral-background-default);
+    color: var(--neutral-text-default);
+  }
+}
+

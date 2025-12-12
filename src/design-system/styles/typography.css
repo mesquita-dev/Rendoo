@@ -1,0 +1,64 @@
+.heading-l {
+  font-family: var(--font-family-brand);
+  font-size: var(--font-size-x24);
+  line-height: var(--line-height-x28);
+  font-weight: var(--font-weight-400);
+  color: var(--branding-text-default);
+}
+
+.heading-m {
+  font-family: var(--font-family-brand);
+  font-size: var(--font-size-x20);
+  line-height: var(--line-height-x26);
+  font-weight: var(--font-weight-400);
+  color: var(--branding-text-default);
+}
+
+.body-l {
+  font-size: var(--font-size-x9);
+  line-height: var(--line-height-x12);
+  font-weight: var(--font-weight-300);
+}
+
+.body-l-medium {
+  font-size: var(--font-size-x9);
+  line-height: var(--line-height-x12);
+  font-weight: var(--font-weight-400);
+}
+
+.body-m {
+  font-size: var(--font-size-x8);
+  line-height: var(--line-height-x10);
+  font-weight: var(--font-weight-300);
+}
+
+.body-m-medium {
+  font-size: var(--font-size-x8);
+  line-height: var(--line-height-x10);
+  font-weight: var(--font-weight-400);
+}
+
+.body-s {
+  font-size: var(--font-size-x7);
+  line-height: var(--line-height-x9);
+  font-weight: var(--font-weight-300);
+}
+
+.label-m {
+  font-size: var(--font-size-x8);
+  line-height: var(--line-height-x10);
+  font-weight: var(--font-weight-300);
+}
+
+.label-s {
+  font-size: var(--font-size-x7);
+  line-height: var(--line-height-x9);
+  font-weight: var(--font-weight-300);
+}
+
+.label-xs {
+  font-size: var(--font-size-x6);
+  line-height: var(--line-height-x8);
+  font-weight: var(--font-weight-300);
+}
+

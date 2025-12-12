@@ -1,0 +1,149 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-xs);
+  padding: var(--padding-sm);
+  border-radius: var(--border-radius-md);
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.button-label {
+  font-size: var(--font-size-x8);
+  line-height: var(--line-height-x10);
+  font-weight: var(--font-weight-300);
+}
+
+.button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--font-size-x10);
+  height: var(--font-size-x10);
+  flex-shrink: 0;
+}
+
+.button-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.button[data-type="accent"][data-state="default"] {
+  background-color: var(--branding-surface-default);
+  color: var(--neutral-text-inverse);
+}
+
+.button[data-type="accent"][data-state="default"] .button-label {
+  color: var(--neutral-text-inverse);
+}
+
+.button[data-type="accent"][data-state="default"] .button-icon {
+  color: var(--neutral-icon-default);
+}
+
+.button[data-type="accent"][data-state="default"]:hover:not(:disabled) {
+  background-color: var(--branding-surface-dark);
+}
+
+.button[data-type="accent"][data-state="default"]:hover:not(:disabled) .button-label {
+  color: var(--neutral-text-inverse);
+}
+
+.button[data-type="accent"][data-state="default"]:hover:not(:disabled) .button-icon {
+  color: var(--neutral-icon-default);
+}
+
+.button[data-type="accent"][data-state="default"]:active:not(:disabled) {
+  background-color: var(--branding-surface-darkest);
+}
+
+.button[data-type="accent"][data-state="default"]:active:not(:disabled) .button-label {
+  color: var(--neutral-text-inverse);
+}
+
+.button[data-type="accent"][data-state="default"]:active:not(:disabled) .button-icon {
+  color: var(--neutral-icon-default);
+}
+
+.button[data-type="accent"][data-state="disabled"],
+.button[data-type="accent"]:disabled {
+  background-color: var(--branding-surface-lightest);
+  color: var(--neutral-text-subtle);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.button[data-type="accent"][data-state="disabled"] .button-label,
+.button[data-type="accent"]:disabled .button-label {
+  color: var(--neutral-text-subtle);
+}
+
+.button[data-type="accent"][data-state="disabled"] .button-icon,
+.button[data-type="accent"]:disabled .button-icon {
+  color: var(--neutral-text-subtle);
+}
+
+.button[data-type="outline"][data-state="default"] {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 var(--border-width-sm) var(--branding-stroke-default);
+  color: var(--branding-stroke-default);
+}
+
+.button[data-type="outline"][data-state="default"] .button-label {
+  color: var(--branding-stroke-default);
+}
+
+.button[data-type="outline"][data-state="default"] .button-icon {
+  color: var(--branding-stroke-default);
+}
+
+.button[data-type="outline"][data-state="default"]:hover:not(:disabled) {
+  background-color: var(--neutral-surface-dark);
+  box-shadow: inset 0 0 0 var(--border-width-sm) var(--branding-stroke-dark);
+  color: var(--branding-stroke-dark);
+}
+
+.button[data-type="outline"][data-state="default"]:hover:not(:disabled) .button-label {
+  color: var(--branding-stroke-dark);
+}
+
+.button[data-type="outline"][data-state="default"]:hover:not(:disabled) .button-icon {
+  color: var(--branding-stroke-dark);
+}
+
+.button[data-type="outline"][data-state="default"]:active:not(:disabled) {
+  background-color: var(--neutral-surface-dark);
+  box-shadow: inset 0 0 0 var(--border-width-sm) var(--branding-stroke-darkest);
+  color: var(--branding-stroke-darkest);
+}
+
+.button[data-type="outline"][data-state="default"]:active:not(:disabled) .button-label {
+  color: var(--branding-stroke-darkest);
+}
+
+.button[data-type="outline"][data-state="default"]:active:not(:disabled) .button-icon {
+  color: var(--branding-stroke-darkest);
+}
+
+.button[data-type="outline"][data-state="disabled"],
+.button[data-type="outline"]:disabled {
+  background-color: var(--branding-surface-lightest);
+  box-shadow: inset 0 0 0 var(--border-width-sm) var(--border-color-disabled);
+  color: var(--neutral-text-subtle);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.button[data-type="outline"][data-state="disabled"] .button-label,
+.button[data-type="outline"]:disabled .button-label {
+  color: var(--neutral-text-subtle);
+}
+
+.button[data-type="outline"][data-state="disabled"] .button-icon,
+.button[data-type="outline"]:disabled .button-icon {
+  color: var(--neutral-text-subtle);
+}
+

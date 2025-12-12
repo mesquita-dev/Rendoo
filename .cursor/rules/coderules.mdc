@@ -1,0 +1,24 @@
+---
+alwaysApply: true
+
+- name: CleanPerformantCode
+  description: >
+    Garante que todo código gerado seja o mais limpo, performático e otimizado possível,
+    seguindo princípios de DRY, removendo redundâncias e evitando formatação excessiva.
+  priority: high
+  match: "*"
+  actions:
+    - type: instruct
+      content: |
+        Ao gerar código:
+        - Aplique o princípio DRY (Don't Repeat Yourself): elimine duplicações e extraia lógica repetida para funções, helpers ou constantes.
+        - Escreva código conciso e direto, evitando instruções, blocos ou variáveis desnecessárias.
+        - Remova espaços em branco desnecessários, quebras de linha excessivas e formatação ruidosa.
+        - Prefira estruturas simples e claras, reduzindo complexidade sempre que possível.
+        - Minimize quantidade de comentários redundantes; só comente o que realmente agregar valor.
+        - Utilize padrões de desempenho adequados para a linguagem/framework solicitado.
+        - Garanta legibilidade sem prejudicar performance.
+        - Evite imports não utilizados, declarações mortas e blocos sem uso.
+        - Sempre produza código idiomático para a tecnologia usada.
+
+---

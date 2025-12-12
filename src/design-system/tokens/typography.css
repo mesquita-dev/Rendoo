@@ -1,0 +1,30 @@
+:root {
+  --font-size-x5: 0.625rem;
+  --font-size-x6: 0.75rem;
+  --font-size-x7: 0.875rem;
+  --font-size-x8: 1rem;
+  --font-size-x9: 1.125rem;
+  --font-size-x10: 1.25rem;
+  --font-size-x12: 1.5rem;
+  --font-size-x16: 2rem;
+  --font-size-x18: 2.25rem;
+  --font-size-x20: 2.5rem;
+  --font-size-x24: 3rem;
+  --font-weight-300: 300;
+  --font-weight-400: 400;
+  --line-height-x5: 0.625rem;
+  --line-height-x6: 0.75rem;
+  --line-height-x7: 0.875rem;
+  --line-height-x8: 1rem;
+  --line-height-x9: 1.125rem;
+  --line-height-x10: 1.25rem;
+  --line-height-x12: 1.5rem;
+  --line-height-x16: 2rem;
+  --line-height-x18: 2.25rem;
+  --line-height-x20: 2.5rem;
+  --line-height-x24: 3rem;
+  --line-height-x26: 3.25rem;
+  --line-height-x28: 3.5rem;
+  --font-family-brand: Stack Sans Text;
+}
+
